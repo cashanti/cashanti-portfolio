@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ed0a87;
+}
+
+nav {
+    background: #51de26;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: rgb(242, 23, 147);
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+input, textarea, select {
+    display: inline-block;
+    width: 60%;
+    margin: 10px auto;
+    padding: 10px;
+    colour:rgb(229, 22, 160)
+}
+
+button {
+    padding: 10px 20px;
+    background: #333;
+    color: rgb(33, 234, 249);
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f50b0b;
+}
+
+.services ul {
+    list-style-type: square;
+    padding: 0;
+}
+
+footer {
+    background: #222;
+    color: rgb(23, 156, 213);
+    text-align: center;
+    padding: 15px;
+}
+img  {
+    width:200px;
+    border-radius:50%;
+}
+}

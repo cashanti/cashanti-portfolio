@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My E-Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <img src="brian.png" alt="My photo" class="profile-img">
+
+        <h1>Brian Weru</h1>
+
+        <h3>About Me</h3>
+        <p>
+            I am a passionate IT student specializing in web development.
+            I enjoy creating responsive websites using HTML, CSS and JavaScript.
+        </p>
+
+        <h3>Contact Me</h3>
+        <p>Email: wachirabrian41@email.com</p>
+        <p>Phone: +254797853185</p>
+
+        <!-- Contact Form -->
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <h2>Services I Offer</h2>
+
+        <ul>
+            <li>🌐 Web Development</li>
+            <li>💻 Website Design</li>
+            <li>🛠️ Website Maintenance</li>
+            <li>📱 Responsive Website Creation</li>
+        </ul>
+
+        <!-- Service Request Form -->
+        <h3>Request a Service</h3>
+        <form id="serviceForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+
+            <select required>
+                <option value="">Select Service</option>
+                <option>Web Development</option>
+                <option>Website Design</option>
+                <option>Website Maintenance</option>
+            </select>
+
+            <textarea placeholder="Describe your project"></textarea>
+            <button type="submit">Submit Request</button>
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Brian Weru | All Rights Reserved</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
